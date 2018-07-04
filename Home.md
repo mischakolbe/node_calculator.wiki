@@ -1,4 +1,3 @@
-Welcome to the node_calculator wiki!
+To be updated soon.
 
-***
-[Check out this amazing test page](https://github.com/mischakolbe/node_calculator/wiki/Test)
+For now; check out the videos on [vimeo](https://vimeo.com/album/4855976):
