@@ -1,2 +1,1 @@
-wat?
-Ohh
+import node_calculator.core as noca
